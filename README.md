@@ -6,43 +6,6 @@ arrow-key through, tap to open, pin-by-pin, and add to the bag as a full outfit.
 
 **All shops, products, prices and people shown are demo data** until you replace them.
 
-## Run it
-
-**Easiest:** install Node.js (the LTS version from https://nodejs.org), unzip this folder, then double-click
-`START-WINDOWS.bat` (Windows) or `START-MAC-LINUX.command` (Mac/Linux). It installs on the first run, starts the
-site and opens your browser. Keep the black window open while you use the site.
-
-**Or by hand** (Node.js 18 or newer, nothing else):
-
-```bash
-npm install
-npm start
-```
-
-Open http://localhost:3000
-
-The terminal prints the exact address, normally http://localhost:3000. If that port is busy it uses the next one
-(3001, 3002...), so always open the address it prints.
-
-### If it does not open
-- **"This site can't be reached":** the server is not running. Start it again and keep its window open.
-- **"Page not found" or a page that is not VARRIOS:** another program is using that address. Open the address the VARRIOS window prints.
-- **"node is not recognized" / "npm: command not found":** install Node.js (LTS), then close and reopen the window.
-- **Wrong folder:** run the commands inside the folder that contains `package.json` and `server.js` (unzipping can create a folder inside a folder).
-- Do not open `public/index.html` by double-clicking it; the site needs the server running.
-
-Other commands: `npm test` (33 end-to-end checks), `npm run dev` (auto-restart),
-`npm run reset` (wipe the demo database; it re-seeds on next start).
-
-## Demo accounts
-
-| Role     | Email                  | Password        |
-|----------|------------------------|-----------------|
-| Customer | customer@varrios.demo  | Customer@12345  |
-| Seller   | seller@varrios.demo    | Seller@12345    |
-| Admin    | admin@varrios.demo     | Admin@12345     |
-
-Change or delete these before going public (edit `seed.js`, then `npm run reset`).
 
 ## What is in the box
 
