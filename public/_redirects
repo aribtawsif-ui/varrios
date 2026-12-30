@@ -1,0 +1,4 @@
+# Used only when the front end is hosted on Netlify (ignored when you run `npm start`).
+# Replace YOUR-APP.onrender.com with the address of your running VARRIOS server, then deploy.
+/api/*      https://YOUR-APP.onrender.com/api/:splat      200
+/uploads/*  https://YOUR-APP.onrender.com/uploads/:splat  200

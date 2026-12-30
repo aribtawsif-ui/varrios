@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>VARRIOS | Shops Under One Roof</title>
+<meta name="description" content="Bangladesh's dedicated fashion marketplace. Shops from across the country, one bag, one delivery charge, AI that knows your size and budget.">
+<link rel="icon" href="/img/favicon.png">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<div class="announce" id="announce"><span>One checkout. One delivery charge. Same-day when shops are near you.</span></div>
+<header class="site-header shopify-section-group-header-group" id="hdr">
+  <a href="#/" class="brand" aria-label="VARRIOS home"><img src="/img/logo-ink.png" width="106" height="46" alt="VARRIOS, Shops Under One Roof"></a>
+  <nav aria-label="Main navigation" id="nav">
+    <a href="#/" data-nav="">Home</a><a href="#/shop" data-nav="shop">Shop</a><a href="#/shop?tag=eid" data-nav="eid">Eid</a><a href="#/ai" data-nav="ai">AI Studio</a><a href="#/shops" data-nav="shops">Shops</a><a href="#/seller" data-nav="seller">Sell<span class="nav-x"> on VARRIOS</span></a>
+  </nav>
+  <form class="search" id="search" role="search" autocomplete="off">
+    <input id="q" type="search" placeholder="Search shirts, panjabi, sneakers..." aria-label="Search products" aria-autocomplete="list" aria-controls="sg">
+    <a class="search-cam" href="#/ai?tab=visual" aria-label="Search with a photo" title="Search with a photo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></a>
+    <div class="suggest" id="sg" role="listbox" hidden></div>
+  </form>
+  <div class="hdr-actions">
+    <a href="#/account" id="acct" class="hbtn" aria-label="Account"><svg width="22" height="24" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="12" cy="9" r="4.5"/><path d="M3.5 23c1-5 4.5-7 8.5-7s7.500 2 8.500 7"/></svg><span id="acct-l">Log in</span></a>
+    <a href="#/account?tab=wishlist" class="hbtn" aria-label="Wishlist"><svg width="22" height="24" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M12 22S3 16 3 9.500A4.700 4.700 0 0 1 12 7a4.700 4.700 0 0 1 9 2.500C21 16 12 22 12 22z"/></svg></a>
+    <button id="open-bag" class="hbtn" aria-label="Open bag"><svg width="22" height="24" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M4 8h16l1 16H3L4 8zM8 8V6a4 4 0 0 1 8 0v2"/></svg><span data-cart-count>0</span></button>
+  </div>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer id="footer"></footer>
+
+<dialog id="bag-dialog" aria-label="Your bag"></dialog>
+<div id="bag-status" role="status" aria-live="polite"></div>
+
+<button id="chat-fab" aria-label="Open shopping assistant"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Ask VARRIOS</span></button>
+<section id="chat" hidden aria-label="Shopping assistant">
+  <div class="chat-head"><b>VARRIOS assistant</b><span id="chat-mode"></span><button id="chat-x" aria-label="Close assistant">&times;</button></div>
+  <div class="chat-log" id="chat-log" aria-live="polite"></div>
+  <form id="chat-form"><input id="chat-in" placeholder="Try: amar budget 2000 taka, casual outfit" maxlength="300" aria-label="Message"><button class="btn btn--sm">Send</button></form>
+</section>
+
+<script src="/js/sizing.js"></script>
+<script src="/js/art.js"></script>
+<script src="/js/runway.js"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>
